@@ -1,0 +1,9 @@
+# Jupyter notebook dependencies for LP Risk & Return Analysis
+jupyter>=1.0.0
+notebook>=6.0.0
+numpy>=1.20.0
+matplotlib>=3.5.0
+ipywidgets>=7.6.0
+
+# Jupyter extensions for collapsible headings and code folding
+jupyter_contrib_nbextensions>=0.7.0
